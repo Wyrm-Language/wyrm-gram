@@ -84,7 +84,7 @@
 
 ; ---- keywords ----------------------------------------------------------
 [
-  "and" "or" "not" "in" "is"
+  "and" "or" "not" "in" "is" "isa"
   "try" "catch" "defer" "on"
   "if" "elif" "else" "while" "for"
   "return" "yield" "from"

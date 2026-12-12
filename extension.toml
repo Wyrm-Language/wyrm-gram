@@ -14,4 +14,4 @@ languages = ["Wyrm"]
 
 [grammars.wyrm]
 repository = "https://github.com/Wyrm-Language/tree-sitter-wyrm"
-rev = "c44c6ffa5fa2c45a99543640f03965e9c37bc9cc"
+rev = "65fa4e1aa1a0d4552dd78d58a7eefbe23c9e9bb7"
